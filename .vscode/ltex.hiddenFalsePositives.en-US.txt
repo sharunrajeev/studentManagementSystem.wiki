@@ -1,0 +1,3 @@
+{"rule":"ENGLISH_WORD_REPEAT_BEGINNING_RULE","sentence":"^\\QAdmin can also reject the applicants with a computer generated email.\\E$"}
+{"rule":"ENGLISH_WORD_REPEAT_BEGINNING_RULE","sentence":"^\\QAdmin will upload the academic records of the students which he can change later if any correction occurs.\\E$"}
+{"rule":"ENGLISH_WORD_REPEAT_BEGINNING_RULE","sentence":"^\\QOpen the browser and navigate to http://localhost:8000/admin/ to view the admin URLs.\\E$"}
